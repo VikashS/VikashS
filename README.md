@@ -9,9 +9,9 @@
   
 - 💛 Secretly in love with software engineering. <br/>
   
--   ⚡ Fun fact **I don't miss any movie of Gru. **
+-   ⚡ Fun fact **I don't miss any movie of Felonious Gru Sr. . **
 
-- ⚡ Check out my Medium **I blog occasionally** but sharing my knowledge through creating content about designing and productionizing ML systems.
+- ⚡ Check out my Medium **I blog occasionally** but sharing my knowledge through creating content about ML systems.
   
 - 👱🏻 Because I am not 100% a robot,so I am also invest some time self-development. Cooking, go for cycling, swimming for long hour are always my favourite. <br/>
 
